@@ -1,1 +1,1 @@
-Este es el juego BuscaMinas
+# Este es el juego BuscaMinas

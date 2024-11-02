@@ -1,3 +1,3 @@
 # Descripción
-## Forma de uso
-### Documentacion técnica
+# Forma de uso
+# Documentacion técnica

@@ -2,6 +2,7 @@
 El objetivo del juego es descubrir todas las celdas libres de minas. Cada celda revelada indica la cantidad de minas que hay en las celdas adyacentes. Utiliza esta información para deducir dónde están ubicadas las minas y evita hacer clic en ellas.
 
 
+
 ## **Instrucciones Básicas**
 Tablero de Juego:
 
@@ -22,6 +23,9 @@ Revelación de Celdas Adyacentes Automática:
 
 Si haces clic en una celda que no tiene minas adyacentes (es decir, el número es "0"), se revelarán automáticamente todas las celdas vecinas hasta que encuentren celdas con números.
 Esto te ayuda a descubrir grandes áreas del tablero sin minas de manera rápida.
+
+
+
 
 ## **Fin del Juego**:
 

@@ -23,3 +23,9 @@ Una vez que la serpiente ocupe todo el tablero se considerará que el jugador ha
 ## Perder partida
 Cuando la serpiente colisione con una pared o alguna parte de su cuerpo el jugador perderá la partida.
 # Documentacion técnica
+## Serpiente
+Es una clase Snake con un array de posiciones y componentes que colocar en dicha posición del tablero (documentación más extensa en comentarios de código).
+## Tablero
+Es un componente de react que tiene múltiples casilla. Además, al pintar la casilla de cada posición se puede añadir un contenido a la casilla que se muestra por pantalla, como un parte del cuerpo de la serpiente o una fruta (documentación más extensa en comentarios de código).
+## Frutas
+Un componente de react. Además, se añadió la clase FruitPositionGenerator que identifica los huecos libres en el tablero y genera la fruta en uno de estos huecos aleatoriamente (documentación más extensa en comentarios de código).

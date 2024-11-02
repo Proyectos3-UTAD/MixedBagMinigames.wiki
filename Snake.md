@@ -1,1 +1,3 @@
-Este es el juego de la **serpiente**
+# Descripción
+## Forma de uso
+### Documentacion técnica

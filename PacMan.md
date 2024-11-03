@@ -11,10 +11,10 @@ El objetivo del juego es comer todas las frutas que hay por el mapa antes de que
 1. **Botón [HOME]:** para volver a la página principal de la web.
 
 ### Acciones para controlar al Comecocos
-1. **UpArrow:** cambian la dirección del comecocos hacia la parte superior del mapa
-2. **LeftArrow:** cambian la dirección del comecocos hacia la parte izquierda del mapa
-3. **DownArrow:** cambian la dirección del comecocos hacia la parte inferior del mapa
-4. **RightArrow:** cambian la dirección del comecocos hacia la parte derecha del mapa
+1. **UpArrow:** cambian la dirección del Comecocos hacia la parte superior del mapa
+2. **LeftArrow:** cambian la dirección del Comecocos hacia la parte izquierda del mapa
+3. **DownArrow:** cambian la dirección del Comecocos hacia la parte inferior del mapa
+4. **RightArrow:** cambian la dirección del Comecocos hacia la parte derecha del mapa
 
 ## Puntuación
 Se obtienen 10 puntos cada vez que el Comecocos come una fruta.

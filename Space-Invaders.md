@@ -2,9 +2,9 @@
 El objetivo del juego es destruir todos los invasores espaciales antes de que lleguen a la parte inferior de la pantalla. Debes moverte y disparar para eliminar a los enemigos mientras evitas sus disparos y otros obstáculos.
 
 ## Instrucciones Básicas:
-# Tablero de Juego: El tablero de juego es una pantalla con una nave espacial controlada por el jugador en la parte inferior y filas de invasores espaciales en la parte superior que se mueven horizontalmente y descienden gradualmente. Hay también obstáculos o barreras que proporcionan cobertura.
+**Tablero de Juego:** El tablero de juego es una pantalla con una nave espacial controlada por el jugador en la parte inferior y filas de invasores espaciales en la parte superior que se mueven horizontalmente y descienden gradualmente. Hay también obstáculos o barreras que proporcionan cobertura.
 
-# Control de la Nave: Utiliza las teclas de dirección izquierda y derecha para mover la nave espacial horizontalmente. Usa la tecla de disparo (por lo general, la barra espaciadora) para disparar proyectiles hacia arriba.
+**Control de la Nave:** Utiliza las teclas de dirección izquierda y derecha para mover la nave espacial horizontalmente. Usa la tecla de disparo (por lo general, la barra espaciadora) para disparar proyectiles hacia arriba.
 
 ## Mecánica del Juego:
 Los invasores espaciales se mueven de un lado a otro de la pantalla y descienden una fila cada cierto tiempo.

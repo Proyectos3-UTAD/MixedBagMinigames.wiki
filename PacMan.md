@@ -17,7 +17,7 @@ El objetivo del juego es comer todas las frutas que hay por el mapa antes de que
 4. **RightArrow:** cambian la dirección del Comecocos hacia la parte derecha del mapa
 
 ## Puntuación
-Se obtienen 10 puntos cada vez que el Comecocos come una fruta.
+Se obtiene 1 puntos cada vez que el Comecocos come una fruta.
 Para comer una fruta el personaje debe pasar por encima de la fruta.
 
 ## Nivel Completado

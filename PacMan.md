@@ -23,8 +23,8 @@ Para comer una fruta el personaje debe pasar por encima de la fruta.
 ## Nivel Completado
 Una vez que el comecocos haya comido todas las frutas del mapa se considerará que el jugador ha ganado la partida.
 
-## Perder partida
-Si el número de vidas llega a 0 la partida acabará.
+## Perder la Partida
+Si el comecocos se choca con un Fantasma la partida acabará.
 
 # Documentacion técnica
 
